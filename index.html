@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IAPS Academy, Biswanath</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+    header { background: #003366; color: white; padding: 20px; text-align: center; }
+    header img { height: 80px; vertical-align: middle; }
+    .slider-container { 
+      position: relative; 
+      width: 90%; 
+      max-width: 90%; 
+      overflow: hidden; 
+      padding: 1rem;
+      margin: 2px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .slides { 
+      width: 100%; 
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .slider-image { 
+      width: 95%; 
+      height: auto; 
+      display: none; 
+      max-height: 600px;
+      object-fit: contain;
+    }
+    .slider-image.active { 
+      display: block; 
+    }
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      font-size: 24px;
+      padding: 15px 20px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      z-index: 10;
+      border-radius: 50%;
+    }
+    .arrow:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+    .prev {
+      left: 20px;
+    }
+    .next {
+      right: 20px;
+    }
+    .dots-container {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 10;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: rgba(255,255,255,0.5);
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .dot.active {
+      background-color: white;
+    }
+    table { width: 90%; margin: 20px auto; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+    th { background: #003366; color: white; }
+    form { width: 90%; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; }
+    label { display: block; margin-top: 10px; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; }
+    #output { background: #e6f7ff; padding: 20px; margin: 20px auto; width: 90%; border-radius: 8px; display: none; }
+    footer { background: #003366; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    .about-us{
+      padding:1rem;
+      margin: 2px;
+    }
+    .heading1{
+      padding:1rem;
+      margin:2px;
+    }
+  </style>
+</head>
+<body>
+
+
+<!--Heading & Logo-->
+<header>
+  <img src="logo.jpg" alt="IAPS Logo">
+  <h1>IAPS Academy, Biswanath</h1>
+</header>
+<br>
+<br>
+
+
+<div class="slider-container">
+  <div class="slides">
+    <img src="01.jpg" class="slider-image active">
+    <img src="02.jpg" class="slider-image">
+    <img src="03.jpg" class="slider-image">
+    <img src="04.jpg" class="slider-image">
+    <img src="05.jpg" class="slider-image">
+    <img src="06.jpg" class="slider-image">
+  </div>
+  <button class="arrow prev" onclick="changeSlide(-1)">&#10094;</button>
+  <button class="arrow next" onclick="changeSlide(1)">&#10095;</button>
+  <div class="dots-container">
+    <span class="dot active" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+  </div>
+</div>
+<br>
+<br>
+<h2 class="about-us">About-Us</h2>
+<p class="heading1">
+  IAPS, Icon Academy of Professional Study, Biswanath Centre, was established in 2009 with a focus on imparting Computer, Technical, and Vocational training. It stands out as the only institute on the North Bank providing both Computer and Technical education, in collaboration with the Governments of Assam and India. Our training methodology emphasizes theory, practical application, and field training. This approach has led to the success of many students, with some being employed in various companies within the state, while others have ventured into establishing their own service centers, data entry centers, e-governance works, DTP centers, video editing studios, and more. The rapid growth of our economy, particularly in segments such as entertainment electronics, industrial electronics, automobile, electrical, mobile phones, and computer hardware, has created a substantial demand for trained professionals. We take pride in bridging this gap by successfully training thousands of students in a relatively short period. What sets our training apart from that provided by polytechnics or Government ITIs is our curriculum and methodology, which are intensely practical and tailored to meet the demands of various industries. Graduates from our institute are fully equipped to enter their chosen professions upon completion of their training. Consequently, there is consistently high demand for candidates trained at our centers. Our mission is to provide every student with a platform to refine their skills and excel in the computer-literate world. We aim to sharpen their existing skills, help them master new technologies, and strive towards our motto of "Bringing People and Computers Together Successfully." Looking ahead, IAPS Biswanath aspires to be recognized as a model Public-Private Partnership (PPP) Computer Training Institute in the country. We aim to meet the prevailing needs of technical manpower through quality, efficient, and resourceful training. Our target is to serve as a source for generating quality human resources through industry-oriented courses that foster self-reliance, employability, and entrepreneurship. We focus on Information, Electronics & Communications Technology (IECT) and allied fields, aiming to provide world-class education and training to society.
+</p>
+   <!--Course available-->
+   <h2><center>Courses We Provide</center></h2>
+<table>
+  <tr><th>Course</th><th>Fee (₹)</th></tr>
+  <tr><td>PGDCA</td><td>15,000</td></tr>
+  <tr><td>ADCA</td><td>12,000</td></tr>
+  <tr><td>DCA</td><td>10,000</td></tr>
+  <tr><td>Video and Photo Editing using Canva</td><td>11,000</td></tr>
+  <tr><td>Web Development</td><td>18,000</td></tr>
+  <tr><td>App Development</td><td>19,000</td></tr>
+  <tr><td>Software Development</td><td>20,000</td></tr>
+  <tr><td>Artificial Intelligence and Data Science</td><td>20,000</td></tr>
+</table>
+<br>
+<br>
+<!--Admission Form-->
+<h2><center>Admission Form</center></h2>
+
+<form id="admissionForm" action="form.html">
+
+  <!-- Personal Details -->
+  <label>First Name</label><input type="text"  name="fname" required>
+  <label>Last Name</label><input type="text" name="lname" required>
+  <label>Father’s Name</label><input type="text" name="father" required>
+  <label>Address</label>
+    <textarea name="address" rows="3" cols="30"></textarea><br><br>
+
+  <label>District</label><input type="text" name="district" required>
+  <label>State</label><input type="text" name="state" required>
+  <label>Phone Number</label><input type="number" name="phone number" required>
+   <label>Email</label><input type="email" name="email" required>
+     <label>Occupation</label><input type="text" name="occupation" required>
+     <label>Training Center Name</label><input type="text" name="tcn" required>
+
+<!--Course apply-->
+  <label>Course Applied For</label>
+  <select name="course" required>
+    <option>PGDCA</option><option>ADCA</option><option>DCA</option>
+    <option>Video and Photo Editing using Canva</option>
+    <option>Web Development</option><option>App Development</option>
+    <option>Software Development</option><option>Artificial Intelligence and Data Science</option>
+  </select>
+
+
+   <label>Gender</label>
+  <select name="gender"><option>Male</option>
+    <option>Female</option>
+    <option>Other</option><select>
+
+ <label>Caste</label>
+  <select name="caste"><option>General</option>
+    <option>OBC</option>
+    <option>SC</option>
+    <option>ST</option>
+    <option>Other</option><select>
+
+  <label>Date of Birth</label><input type="text" name="dob">
+
+
+  <label>Religion</label>
+  <select name="religion"><option>Hindu</option><option>Muslim</option><option>Christian</option><option>Sikh</option><option>Buddhist</option><option>Jain</option><option>Other</option></select>
+
+  <!-- Academic Details -->
+  <label>Education Qualification</label>
+  <select name="education"><option>10th Pass</option><option>12th Pass</option><option>Graduate</option><option>Postgraduate</option><option>Diploma</option></select>
+
+  <label>Working Experience</label>
+  <select name="we"><option>None</option><option>1–2 Years</option><option>3–5 Years</option><option>5+ Years</option></select>
+
+  <label>Previous Skill Course Attended</label>
+  <select name="psca"><option>None</option><option>Basic Computer Course</option><option>DCA</option><option>ADCA</option><option>Web Development</option><option>Other</option></select>
+
+  <!-- Other Details -->
+  <label>Aadhaar Card Number</label><input type="number" name="acn">
+  <label>PAN Card Number</label><input type="text" name="pcn">
+  <br>
+  <br>
+
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</form>
+
+<div id="output"></div>
+
+<footer>
+  <p>Contact: +91-9876543210 | Email: info@iapsbiswanath.in</p>
+  <p>Address: IAPS Academy, Biswanath, Assam, India</p>
+</footer>
+
+
+<!--Java Script-->
+
+<script>
+  // Image Slider
+  let index = 0;
+  const slides = document.querySelectorAll('.slides img');
+  setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+  }, 3000);
+</script>
+
+</body>
+</html>
